@@ -1,0 +1,46 @@
+Tela do Jogo
+	- background
+	Importar as sprites OK
+	Colocar na room OK
+		Criar as layers do bg e colocar as imagens
+		Horizontal tile faz a imaegem do Bg se repetir horizontalmente 
+		   e speed faz a imagem se mover horizontal (x) ou vertical (y)
+	
+	Resolução do jogo (width e height da room em pixels)
+		Camera é o que o usuário vai ver
+		Viewport  (janela do jogo)
+		Camera e viewports vdevem ser proporcionais (ver site de proporções: https://pacoup.com/2011/06/12/list-of-true-169-resolutions/)
+	
+	Player
+		Importar a sprite e criar o objeto
+		Criar layer e colocar na room
+		Movimento
+			Cair
+			Subir ao bater assa (apertar space)
+			O passaro só pode bater asa quando apertar espaço
+			bater nos obstáculos
+		Efeito de morte do player
+			Pare tudo, player não consegue bater asas e inimigo vai parar
+			
+	Inimigo Passaro
+		Importar sprites e criar objeto
+		Criar layer
+		Ir pra esquerda e colidir com o player
+		Intervalo de criação dos pássaros maior que o das árvores
+
+	Arvorezinha
+		Importar sprite e Criar obj 
+		
+	Geração procedural do level
+		De tempos em tempos criar uma árvore e um pássaro
+		
+	Sistema de pontuação
+		Ganha pontos enquanto não perder
+		
+	Sistema de level
+		
+
+Tela Inicial
+
+
+Tela Loja
