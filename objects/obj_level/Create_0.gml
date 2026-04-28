@@ -1,5 +1,7 @@
 //zerando a pontuação na criação do level
 global.pontos = 0;
+global.level = 1;
+global.velocidade = 1;
 
 randomize();
 var _tempo  = game_get_speed(gamespeed_fps) * 1;

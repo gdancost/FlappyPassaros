@@ -2,6 +2,10 @@
 global.perdeu = false;
 global.pontos =  0;
 global.level =  1;
+global.velocidade = 1;
+
+//lista de pontos pra subir de level
+global.lista_pontos = [100, 250, 500, 800, 1200, 1800, 2500, 3500, 5000];
 
 #endregion
 
